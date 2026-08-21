@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+
+  background: #f4f6f8;
+
+  color: #1f2937;
+}
+
+
+/* Demo */
+
+.demo-page {
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 30px;
+}
+
+
+.demo-card {
+  width: 650px;
+
+  max-width: 100%;
+
+  background: white;
+
+  padding: 40px;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 10px 35px
+    rgba(0, 0, 0, 0.08);
+
+  text-align: center;
+}
+
+
+.demo-card h1 {
+  margin-bottom: 10px;
+}
+
+
+.description {
+  color: #6b7280;
+
+  line-height: 1.6;
+
+  margin-bottom: 30px;
+}
+
+
+/* Normal content */
+
+.normal-content {
+  padding: 25px;
+
+  margin-bottom: 25px;
+
+  background: #ecfdf5;
+
+  border: 1px solid #a7f3d0;
+
+  border-radius: 10px;
+
+  color: #065f46;
+}
+
+
+.normal-content h2 {
+  margin-bottom: 8px;
+}
+
+
+/* Buttons */
+
+.danger-button,
+.error-boundary-card button {
+  padding: 12px 22px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  font-size: 15px;
+
+  font-weight: bold;
+}
+
+
+.danger-button {
+  background: #dc2626;
+
+  color: white;
+}
+
+
+.danger-button:hover {
+  background: #b91c1c;
+}
+
+
+/* Error Boundary */
+
+.error-boundary {
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 30px;
+
+  background: #fef2f2;
+}
+
+
+.error-boundary-card {
+  width: 550px;
+
+  max-width: 100%;
+
+  padding: 40px;
+
+  background: white;
+
+  border-radius: 16px;
+
+  text-align: center;
+
+  box-shadow:
+    0 10px 35px
+    rgba(0, 0, 0, 0.1);
+
+  border:
+    1px solid #fecaca;
+}
+
+
+.error-icon {
+  font-size: 50px;
+
+  margin-bottom: 15px;
+}
+
+
+.error-boundary-card h1 {
+  color: #991b1b;
+
+  margin-bottom: 12px;
+}
+
+
+.error-boundary-card p {
+  color: #6b7280;
+
+  line-height: 1.6;
+
+  margin-bottom: 25px;
+}
+
+
+.error-boundary-card button {
+  background: #2563eb;
+
+  color: white;
+}
+
+
+.error-boundary-card button:hover {
+  background: #1d4ed8;
+}
